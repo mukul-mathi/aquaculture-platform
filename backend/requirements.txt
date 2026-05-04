@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+google-genai
+groq
+httpx
+python-multipart
+pillow
+aiosqlite
+requests
