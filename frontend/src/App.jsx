@@ -5,6 +5,7 @@ import DiseasePage from './pages/DiseasePage';
 import FeedPage from './pages/FeedPage';
 import MarketPage from './pages/MarketPage';
 import WeatherPage from './pages/WeatherPage';
+import NewsPage from './pages/NewsPage';
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
             <Route path="/feed" element={<FeedPage />} />
             <Route path="/market" element={<MarketPage />} />
             <Route path="/weather" element={<WeatherPage />} />
+            <Route path="/news" element={<NewsPage />} />
           </Routes>
         </main>
       </div>

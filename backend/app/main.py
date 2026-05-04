@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routers import disease, feed, market, weather
+from app.routers import disease, feed, market, weather, news
 from app.database.db import init_db
 from dotenv import load_dotenv
 import os
@@ -20,6 +20,7 @@ app.include_router(disease.router, prefix="/api/disease", tags=["Disease Detecti
 app.include_router(feed.router,    prefix="/api/feed",    tags=["Feed Tracker"])
 app.include_router(market.router,  prefix="/api/market",  tags=["Market Prices"])
 app.include_router(weather.router, prefix="/api/weather", tags=["Weather Advisory"])
+app.include_router(news.router,    prefix="/api/news",    tags=["News & Tips"])
 
 @app.on_event("startup")
 def startup():

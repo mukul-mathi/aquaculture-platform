@@ -5,6 +5,7 @@ const modules = [
   { to: '/feed',    label: 'Feed Tracker',       icon: '🐟', desc: 'Track daily feed usage and calculate costs', color: 'bg-green-50 border-green-200' },
   { to: '/market',  label: 'Market Prices',      icon: '📈', desc: 'Monitor prawn/fish prices at local markets', color: 'bg-yellow-50 border-yellow-200' },
   { to: '/weather', label: 'Weather Advisory',   icon: '⛅', desc: 'Get AI farming advice based on today\'s weather', color: 'bg-blue-50 border-blue-200' },
+  { to: '/news',    label: 'News & Farming Tips', icon: '📰', desc: 'Live aquaculture news, farming tips & disease treatments', color: 'bg-purple-50 border-purple-200' },
 ];
 
 export default function Dashboard() {

@@ -7,6 +7,7 @@ const links = [
   { to: '/feed',    label: 'Feed Tracker',      icon: '🐟' },
   { to: '/market',  label: 'Market Prices',     icon: '📈' },
   { to: '/weather', label: 'Weather Advisory',  icon: '⛅' },
+  { to: '/news',    label: 'News & Tips',        icon: '📰' },
 ];
 
 export default function Sidebar() {

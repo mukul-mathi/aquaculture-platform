@@ -26,3 +26,8 @@ export const getPriceTrend = (species) => API.get(`/market/trend/${species}`);
 // Weather
 export const getWeatherAdvisory = (lat, lon) => API.get(`/weather/advisory?lat=${lat}&lon=${lon}`);
 export const getWeatherHistory = () => API.get('/weather/history');
+
+// News & Tips
+export const getLatestNews = () => API.get('/news/latest');
+export const getFarmingTips = () => API.get('/news/tips');
+export const getDiseaseTreatment = (disease) => API.get(`/news/disease-treatment/${encodeURIComponent(disease)}`);
